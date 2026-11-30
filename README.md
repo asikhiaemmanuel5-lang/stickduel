@@ -3,7 +3,8 @@
 A hand-drawn stickman sword game site plus a 1v1 PvP arena with online play.
 
 ```
-index.html          the website (game, high scores, about, arsenal)
+index.html          STICKVERSE, the animated 2D home page (this is what / shows)
+duel/index.html     Stick Duel website (survival game, high scores, about, arsenal)
 arena/index.html    the PvP arena (vs CPU, 2 players, online with a code)
 vercel.json         tells Vercel to serve clean URLs
 ```
@@ -25,7 +26,7 @@ No build step and no dependencies to install. It is plain HTML, CSS and JavaScri
 1. `npm i -g vercel`
 2. Run `vercel` in this folder and answer the prompts, then `vercel --prod`.
 
-Your site will be at `https://your-project.vercel.app` and the arena at `/arena`.
+Your site will be at `https://your-project.vercel.app` and the games at `/duel` and `/arena`.
 
 ## How online play works
 The arena uses PeerJS (loaded from a CDN) so two browsers connect directly using the code.
